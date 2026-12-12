@@ -2,14 +2,14 @@
 
 # makefun-loading-screen-tip
 
-> Tip: Save your game before entering a room where someone says, 'We need to talk.'
+> Tip: Save before 'we need to talk.' There is no respawn, only sleeping on the couch.
 
-Games teach you to save before a boss door. Real life has its own
-boss door, and behind it someone is waiting with the four words
-nobody wants to hear. The tip treats that conversation with the
-respect it deserves: prepare first, walk in second.
+Games warn you before the boss door. Real life's boss door has
+someone behind it saying four dreaded words — and unlike a game,
+losing this fight does not reload your save. It relocates you
+to the couch.
 
-The line is 81 characters, inside the bounty's 160-character cap.
+The line is 84 characters, inside the bounty's 160-character cap.
 
 ## Running it
 
